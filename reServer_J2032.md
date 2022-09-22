@@ -25,7 +25,7 @@ sudo apt install -y alien autoconf automake build-essential dkms fakeroot gawk g
 
 #### STEP 1: Clone repo
 ```bash
-git clone https://github.com/peterpanstechland/zfs.git
+git clone https://github.com/Seeed-Projects/zfs.git
 ```
 
 #### STEP 2: Preparation
